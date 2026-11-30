@@ -1,22 +1,27 @@
 [
         {
             "Filename": "2032-world-height-1.1.jar",
-            "Url": "https://cdn.modrinth.com/data/JTNe4RSx/versions/4isbwBRE/2032-world-height-1.1.jar"
+            "Url": "https://cdn.modrinth.com/data/JTNe4RSx/versions/4isbwBRE/2032-world-height-1.1.jar",
+            "RelativeFilepath":"minecraft/mods"
         },
         {
             "Filename": "AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
-            "Url": "https://cdn.modrinth.com/data/fM515JnW/versions/WGalCQAo/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar"
+            "Url": "https://cdn.modrinth.com/data/fM515JnW/versions/WGalCQAo/AmbientSounds_NEOFORGE_v6.3.11_mc1.21.1.jar",
+          "RelativeFilepath":"minecraft/mods"
         },
         {
             "Filename": "BOMD-NeoForge-1.21-1.3.3.jar",
-            "Url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/snhDYBxP/BOMD-NeoForge-1.21-1.3.3.jar"
+            "Url": "https://cdn.modrinth.com/data/hFUzfDsn/versions/snhDYBxP/BOMD-NeoForge-1.21-1.3.3.jar",
+          "RelativeFilepath":"minecraft/mods"
         },
         {
             "Filename": "BadOptimizations-2.4.1-1.21.1.jar",
-            "Url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar"
+            "Url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/S2qthD5S/BadOptimizations-2.4.1-1.21.1.jar",
+          "RelativeFilepath":"minecraft/mods"
         },
         {
             "Filename": "Boss Checklist - Incendium Compatibility 1.21.1 1.0.0 NeoForge.jar",
+          "RelativeFilepath":"minecraft/mods",
             "Url": "https://cdn.modrinth.com/data/yQgpun4Y/versions/8FQUzkIF/Boss%20Checklist%20-%20Incendium%20Compatibility%201.21.1%201.0.0%20NeoForge.jar"
         }
 ]
