@@ -1,6 +1,13 @@
 [
         
         {
+            "Filename": "config.toml",
+            "Url": "https://raw.githubusercontent.com/frizxy/dehsetlauncher2/refs/heads/main/config.toml",
+            "RelativeFilepath":"minecraft/mods",
+                "md5_code":"b45ab5874315221d8616128fa6de3416",
+                "mustbeMerged":true
+        },
+        {
             "Filename": "2032-world-height-1.1.jar",
             "Url": "https://cdn.modrinth.com/data/JTNe4RSx/versions/4isbwBRE/2032-world-height-1.1.jar",
             "RelativeFilepath":"minecraft/mods",
