@@ -3,7 +3,7 @@
         {
             "Filename": "config.toml",
             "Url": "https://raw.githubusercontent.com/frizxy/dehsetlauncher2/refs/heads/main/config.toml",
-            "RelativeFilepath":"minecraft/mods",
+            "RelativeFilepath":"minecraft/config",
                 "md5_code":"b45ab5874315221d8616128fa6de3416",
                 "mustbeMerged":true
         },
